@@ -8,6 +8,7 @@ public class Hijo extends Padre{
 
     @Override
     public void hacerSonido(){
+        System.out.println("..............");  
         System.out.println("Hijo");
         System.out.println("Nombre "+this.nombre);
         System.out.println("Edad"+this.edad);
