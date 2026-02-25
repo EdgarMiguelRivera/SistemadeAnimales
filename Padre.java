@@ -9,7 +9,6 @@ public class Padre{
 
     public void hacerSonido(){
         System.out.println("Padre");
-        System.out.println("Nombre "+this.nombre);
-        System.out.println("Edad"+this.edad);
+        System.out.println("El animal hace un sonido");
     }
 }
